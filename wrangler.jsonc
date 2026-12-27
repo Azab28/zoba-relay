@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "zoba-relay",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "durable_objects": { "bindings": [{ "name": "ROOMS", "class_name": "Room" }] },
+  // Nothing is stored, but this is the only kind that the free plan has.
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Room"] }],
+  "observability": { "enabled": false },
+  "send_metrics": false
+}
